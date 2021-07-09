@@ -4,6 +4,7 @@
  ## How to start building up the website by following certain steps.
 
     |SL.NO|STEPS|CONTENT|
-     ---|---|---
+      ---|---|---
+    |1|A| 
        
     
